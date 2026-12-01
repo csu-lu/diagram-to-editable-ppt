@@ -1,0 +1,19 @@
+{
+  "canvas_width": 1024.0,
+  "canvas_height": 571.0,
+  "slide_width_pt": 960.0,
+  "slide_height_pt": 535.3125,
+  "layers": [
+    "01_base.svg",
+    "01b_orange_back.svg",
+    "01c_right_rack.svg",
+    "01d_cyan_upper.svg",
+    "02a_tall_rack.svg",
+    "02b_mid_ribbon.svg",
+    "02c_mid_rack.svg",
+    "02d_mid_orange_arc.svg",
+    "02e_front_rack.svg",
+    "03_details.svg",
+    "04_ribbon.svg"
+  ]
+}

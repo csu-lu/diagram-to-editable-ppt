@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024.00" height="571.00" viewBox="0 0 1024.00 571.00">
+  <rect id="canvas_frame" x="0" y="0" width="1024.00" height="571.00" fill="#FFFFFF" fill-opacity="0.004" stroke="none" />
+  <rect id="background" x="0" y="0" width="1024.00" height="571.00" fill="#FFFFFF" stroke="none" />
+  <polygon id="slab_left_edge" points="133.00,323.00 512.00,545.00 512.00,565.00 133.00,344.00" fill="#CBD4E0" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon id="slab_right_edge" points="512.00,545.00 891.00,323.00 891.00,344.00 512.00,565.00" fill="#A6B1C3" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon id="slab_top" points="512.00,102.00 891.00,323.00 512.00,545.00 133.00,323.00" fill="#DEE5ED" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1376.00" height="768.00" viewBox="0 0 1376.00 768.00">
+  <rect id="canvas_frame" x="0" y="0" width="1376.00" height="768.00" fill="#FFFFFF" fill-opacity="0.004" stroke="none" />
+  <g id="slab_bottom_yellow">
+    <polygon points="483.98,594.50 687.50,712.00 687.50,734.03 483.98,616.53" fill="#EDC582" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+    <polygon points="687.50,712.00 891.02,594.50 891.02,616.53 687.50,734.03" fill="#DAAA67" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+    <polygon points="687.50,477.00 891.02,594.50 687.50,712.00 483.98,594.50" fill="#F4D69A" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="slab_mid_blue">
+    <polygon points="483.98,395.34 687.50,512.84 687.50,534.87 483.98,417.37" fill="#A4CEF1" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+    <polygon points="687.50,512.84 891.02,395.34 891.02,417.37 687.50,534.87" fill="#8AB6DF" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+    <polygon points="687.50,277.84 891.02,395.34 687.50,512.84 483.98,395.34" fill="#BFDEF9" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+  <g id="slab_top_purple">
+    <polygon points="483.98,183.25 687.50,300.75 687.50,322.78 483.98,205.28" fill="#D2B1E3" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+    <polygon points="687.50,300.75 891.02,183.25 891.02,205.28 687.50,322.78" fill="#B79ED4" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+    <polygon points="687.50,65.75 891.02,183.25 687.50,300.75 483.98,183.25" fill="#E5CFF3" stroke="#1F2937" stroke-width="1.4" stroke-linejoin="round" />
+  </g>
+</svg>

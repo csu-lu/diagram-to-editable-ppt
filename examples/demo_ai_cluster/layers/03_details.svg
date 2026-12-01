@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024.00" height="571.00" viewBox="0 0 1024.00 571.00">
+  <rect id="canvas_frame" x="0" y="0" width="1024.00" height="571.00" fill="#FFFFFF" fill-opacity="0.004" stroke="none" />
+  <g id="cooling_manifold_outer">
+    <path d="M 203.50,310.00 L 203.50,331.00 A 56.50,31.50 0 0 0 316.50,331.00 L 316.50,310.00 A 56.50,31.50 0 0 1 203.50,310.00 Z" fill="#1E8872" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" />
+    <ellipse cx="260.00" cy="310.00" rx="56.50" ry="31.50" fill="#4DC09D" stroke="#1E293B" stroke-width="1.4" />
+  </g>
+  <g id="cooling_manifold_inner">
+    <path d="M 222.00,307.00 L 222.00,311.50 A 38.00,21.00 0 0 0 298.00,311.50 L 298.00,307.00 A 38.00,21.00 0 0 1 222.00,307.00 Z" fill="#19725F" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round" />
+    <ellipse cx="260.00" cy="307.00" rx="38.00" ry="21.00" fill="#279E84" stroke="#1E293B" stroke-width="1.2" />
+    <ellipse cx="260.00" cy="307.00" rx="21.28" ry="11.76" fill="none" stroke="#1E293B" stroke-width="1.1" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024.00" height="571.00" viewBox="0 0 1024.00 571.00">
+  <rect id="canvas_frame" x="0" y="0" width="1024.00" height="571.00" fill="#FFFFFF" fill-opacity="0.004" stroke="none" />
+  <path id="orange_bus_mid_left" d="M 340.00,281.00 C 364.70,264.03 386.60,242.43 414.10,230.10 C 441.60,217.77 477.68,206.52 505.00,207.00 C 532.32,207.48 553.67,224.33 578.00,233.00 L 578.00,267.00 C 553.67,258.33 532.32,241.48 505.00,241.00 C 477.68,240.52 441.60,251.77 414.10,264.10 C 386.60,276.43 364.70,298.03 340.00,315.00 Z" fill="#F5A623" fill-opacity="0.4" stroke="#C67408" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle id="o_node_1" cx="414.10" cy="247.10" r="11.00" fill="#EB9B26" stroke="#C67408" stroke-width="1.2" />
+</svg>

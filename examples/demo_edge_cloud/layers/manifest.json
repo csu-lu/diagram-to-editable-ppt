@@ -1,0 +1,14 @@
+{
+  "canvas_width": 1376.0,
+  "canvas_height": 768.0,
+  "slide_width_pt": 960.0,
+  "slide_height_pt": 535.814,
+  "layers": [
+    "00_background.svg",
+    "00b_back_ribbon.svg",
+    "01_base.svg",
+    "02_buildings.svg",
+    "03_details.svg",
+    "04_ribbon.svg"
+  ]
+}

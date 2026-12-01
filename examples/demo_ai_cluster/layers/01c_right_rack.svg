@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024.00" height="571.00" viewBox="0 0 1024.00 571.00">
+  <rect id="canvas_frame" x="0" y="0" width="1024.00" height="571.00" fill="#FFFFFF" fill-opacity="0.004" stroke="none" />
+  <g id="rack_right">
+    <polygon points="575.00,112.00 632.00,145.00 632.00,302.00 575.00,269.00" fill="#8399B0" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="632.00,145.00 688.00,111.00 688.00,268.00 632.00,302.00" fill="#5E7C98" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="632.00,79.00 688.00,111.00 632.00,145.00 575.00,112.00" fill="#9DB9CE" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="582.98,149.59 624.02,173.35 624.02,179.77 582.98,156.01" fill="#26314A" />
+    <polygon points="582.98,160.41 624.02,184.17 624.02,190.59 582.98,166.83" fill="#26314A" />
+    <polygon points="582.98,171.23 624.02,194.99 624.02,201.41 582.98,177.65" fill="#26314A" />
+    <polygon points="582.98,182.05 624.02,205.81 624.02,212.23 582.98,188.47" fill="#26314A" />
+    <polygon points="582.98,192.86 624.02,216.62 624.02,223.05 582.98,199.29" fill="#26314A" />
+    <polygon points="582.98,203.68 624.02,227.44 624.02,233.87 582.98,210.11" fill="#26314A" />
+    <polygon points="582.98,214.50 624.02,238.26 624.02,244.69 582.98,220.93" fill="#26314A" />
+    <polygon points="582.98,225.32 624.02,249.08 624.02,255.50 582.98,231.74" fill="#26314A" />
+    <polygon points="582.98,236.14 624.02,259.90 624.02,266.32 582.98,242.56" fill="#26314A" />
+    <polygon points="582.98,246.96 624.02,270.72 624.02,277.14 582.98,253.38" fill="#26314A" />
+    <polygon points="582.98,257.78 624.02,281.54 624.02,287.96 582.98,264.20" fill="#26314A" />
+    <polygon points="611.48,148.82 623.45,155.75 623.45,162.81 611.48,155.88" fill="#8AE5D0" stroke="#1E293B" stroke-width="0.9" stroke-linejoin="round" />
+  </g>
+  <g id="right_cooling_unit">
+    <polygon points="614.00,96.00 639.00,110.00 639.00,124.00 614.00,110.00" fill="#8399B0" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round" />
+    <polygon points="639.00,110.00 656.00,99.00 656.00,113.00 639.00,124.00" fill="#5E7C98" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round" />
+    <polygon points="632.00,85.00 656.00,99.00 639.00,110.00 614.00,96.00" fill="#9DB9CE" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+</svg>

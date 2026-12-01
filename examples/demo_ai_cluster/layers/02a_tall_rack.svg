@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024.00" height="571.00" viewBox="0 0 1024.00 571.00">
+  <rect id="canvas_frame" x="0" y="0" width="1024.00" height="571.00" fill="#FFFFFF" fill-opacity="0.004" stroke="none" />
+  <g id="rack_tall">
+    <polygon points="325.00,48.00 384.00,82.00 384.00,302.00 325.00,268.00" fill="#526380" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="384.00,82.00 439.00,47.00 439.00,268.00 384.00,302.00" fill="#576A8B" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="384.00,15.00 439.00,47.00 384.00,82.00 325.00,48.00" fill="#95A6C4" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="333.26,83.56 375.74,108.04 375.74,115.12 333.26,90.64" fill="#26314A" />
+    <polygon points="333.26,95.04 375.74,119.52 375.74,126.60 333.26,102.12" fill="#26314A" />
+    <polygon points="333.26,106.52 375.74,131.00 375.74,138.08 333.26,113.60" fill="#26314A" />
+    <polygon points="333.26,118.00 375.74,142.48 375.74,149.56 333.26,125.09" fill="#26314A" />
+    <polygon points="333.26,129.48 375.74,153.96 375.74,161.05 333.26,136.57" fill="#26314A" />
+    <polygon points="333.26,140.97 375.74,165.45 375.74,172.53 333.26,148.05" fill="#26314A" />
+    <polygon points="333.26,152.45 375.74,176.93 375.74,184.01 333.26,159.53" fill="#26314A" />
+    <polygon points="333.26,163.93 375.74,188.41 375.74,195.49 333.26,171.01" fill="#26314A" />
+    <polygon points="333.26,175.41 375.74,199.89 375.74,206.97 333.26,182.49" fill="#26314A" />
+    <polygon points="333.26,186.89 375.74,211.37 375.74,218.45 333.26,193.97" fill="#26314A" />
+    <polygon points="333.26,198.37 375.74,222.85 375.74,229.93 333.26,205.45" fill="#26314A" />
+    <polygon points="333.26,209.85 375.74,234.33 375.74,241.41 333.26,216.93" fill="#26314A" />
+    <polygon points="333.26,221.33 375.74,245.81 375.74,252.90 333.26,228.42" fill="#26314A" />
+    <polygon points="333.26,232.82 375.74,257.30 375.74,264.38 333.26,239.90" fill="#26314A" />
+    <polygon points="333.26,244.30 375.74,268.78 375.74,275.86 333.26,251.38" fill="#26314A" />
+    <polygon points="333.26,255.78 375.74,280.26 375.74,287.34 333.26,262.86" fill="#26314A" />
+    <polygon points="362.76,82.96 375.15,90.10 375.15,97.80 362.76,90.66" fill="#8AE5D0" stroke="#1E293B" stroke-width="0.9" stroke-linejoin="round" />
+  </g>
+  <g id="tall_cooling_unit">
+    <polygon points="365.00,32.00 392.00,47.00 392.00,62.00 365.00,47.00" fill="#526380" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round" />
+    <polygon points="392.00,47.00 409.00,36.00 409.00,51.00 392.00,62.00" fill="#576A8B" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round" />
+    <polygon points="383.00,21.00 409.00,36.00 392.00,47.00 365.00,32.00" fill="#95A6C4" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+</svg>
